@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ALON Smiles by Design | Oral Surgery Soft Food Guide</title>
+  <meta name="description" content="Soft food and no-chew recipe guide for healing after oral surgery and All-on-X treatment." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="ALON home">
+        <img src="assets/alon-logo.png" alt="ALON Smiles by Design logo" />
+      </a>
+      <nav class="site-nav">
+        <a href="#rules">Healing Rules</a>
+        <a href="#recipes">Recipes</a>
+        <a href="#tips">Quick Tips</a>
+        <a href="#links">Office Links</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Post-op recipes</p>
+          <h1>You don't have to starve after oral surgery &amp; you don't have to feel miserable either!</h1>
+          <p class="lede">
+            Here's a helpful guide with soft food ideas, no-chew reminders, and easy recipes. Curated by your care team at Alon Hawaii.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#recipes">Browse recipes</a>
+            <a class="button button-secondary" href="#rules">See food rules</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <img class="hero-photo" src="assets/dr-greco.jpg" alt="Portrait of Dr. Joan Greco" />
+          <div class="hero-card-copy">
+            <h2>Healing first.</h2>
+            <p>Simple food choices. Clear instructions. Better recovery support.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="recipes">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Recipe guide</p>
+          <h2>Soft food ideas by meal</h2>
+          <p>Use the filters to narrow the list. Every recipe is intended to stay gentle, soft, and recovery-friendly.</p>
+        </div>
+
+        <div class="controls">
+          <div class="filter-row" role="group" aria-label="Recipe category filters">
+            <button class="chip active" data-filter="all">All</button>
+            <button class="chip" data-filter="breakfast">Breakfast</button>
+            <button class="chip" data-filter="lunch">Lunch</button>
+            <button class="chip" data-filter="snacks">Snacks</button>
+            <button class="chip" data-filter="dinner">Dinner</button>
+          </div>
+          <label class="search-wrap">
+            <span class="sr-only">Search recipes</span>
+            <input id="searchInput" type="search" placeholder="Search eggs, soup, smoothie, salmon..." />
+          </label>
+        </div>
+
+        <div id="recipeGrid" class="recipe-grid"></div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="rules">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Don't forget</p>
+          <h2>Basic food rules</h2>
+          <p>Remember these for a smooth recovery process.</p>
+        </div>
+
+        <div class="rule-panels">
+          <article class="panel accent">
+            <h3>All-on-X: 3 month diet</h3>
+            <ul>
+              <li>Strict no-chew diet.</li>
+              <li>Choose foods that are pureed, blenderized, or easy to mash with a fork.</li>
+              <li>If your teeth need to come together to bite, skip it.</li>
+              <li>Avoid crunchy, chewy, seeded, or hard foods.</li>
+            </ul>
+          </article>
+          <article class="panel">
+            <h3>General post-op diet</h3>
+            <ul>
+              <li>Day 1: clear liquids only and nothing hot.</li>
+              <li>Then move to soft foods like smoothies, eggs, oatmeal, mashed potatoes, and similar textures.</li>
+              <li>Advance only as tolerated and only when comfort allows.</li>
+            </ul>
+          </article>
+          <article class="panel">
+            <h3>Important no's</h3>
+            <ul>
+              <li>No straws.</li>
+              <li>No carbonated drinks early on.</li>
+              <li>No smoking.</li>
+              <li>No mouthwash or peroxide in the first week unless your surgeon tells you otherwise.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="tips">
+      <div class="container">
+        <div class="section-heading narrow">
+          <p class="eyebrow">Recovery basics</p>
+          <h2>Diet isn't everything</h2>
+        </div>
+        <div class="tip-grid">
+          <article class="tip-card"><strong>Bleeding:</strong> Bite on gauze as directed. If bleeding continues, call the office.</article>
+          <article class="tip-card"><strong>Swelling:</strong> Use ice in short cycles during the first 48 hours.</article>
+          <article class="tip-card"><strong>Sleep:</strong> Keep your head elevated with pillows for the first week.</article>
+          <article class="tip-card"><strong>Cleaning:</strong> Start gentle salt-water rinses the day after surgery.</article>
+          <article class="tip-card"><strong>Activity:</strong> Take it easy. Avoid heavy lifting and strenuous activity.</article>
+          <article class="tip-card"><strong>Temperature:</strong> Warm or cool foods are better than very hot foods right after surgery.</article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="links">
+      <div class="container links-grid">
+        <div>
+          <p class="eyebrow">Office resources</p>
+          <h2>Further care instructions</h2>
+          <p class="muted">Check out these links for more information.</p>
+        </div>
+        <div class="link-cards">
+          <a class="link-card" href="https://drjoangreco.com/instructions/all-on-x-post-operation-dietary-restrictions/" target="_blank" rel="noopener noreferrer">
+            <span>All-on-X dietary restrictions</span>
+            <strong>Open page</strong>
+          </a>
+          <a class="link-card" href="https://drjoangreco.com/instructions/post-op/" target="_blank" rel="noopener noreferrer">
+            <span>General post-op instructions</span>
+            <strong>Open page</strong>
+          </a>
+          <a class="link-card" href="https://drjoangreco.com/instructions/removal-multiple-teeth/" target="_blank" rel="noopener noreferrer">
+            <span>After mutiple extractions</span>
+            <strong>Open page</strong>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <img src="assets/alon-logo-stacked.png" alt="ALON Smiles by Design stacked logo" />
+      <div>
+        <p>ALON Smiles by Design</p>
+        <p class="muted">Soft food guide for recovery after oral surgery.</p>
+      </div>
+      <a class="back-top" href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
